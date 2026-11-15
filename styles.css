@@ -17815,7 +17815,7 @@ body {
 .work-ladder-band--02 { width: 66%; }
 .work-ladder-band--03 { width: 83%; }
 .work-ladder-band--04 { width: 100%; }
-.work-ladder-band--final { margin-bottom: 0; }
+.work-ladder-band:last-of-type { margin-bottom: 0; }
 
 .work-ladder-marker {
   position: absolute;
@@ -19103,4 +19103,57 @@ body {
   .hero-atlas-rail small {
     font-size: 0.42rem;
   }
+}
+
+/* Homepage studio section: link through to the full Studio page. */
+.home-page #studio .studio-section-foot {
+  display: flex;
+  margin-top: 20px;
+}
+
+.home-page #studio .studio-explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 46px;
+  padding: 0 18px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 0.76rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.home-page #studio .studio-explore-link:hover { background: var(--brass); }
+
+/* Homepage on phones: keep the claim and the numbers, drop the illustrative
+   diagrams (the detail pages carry them), and fix the squeezed work heading. */
+@media (max-width: 760px) {
+  .home-page .work-ladder-total {
+    grid-column: auto;
+    text-align: left;
+  }
+
+  .home-page .work-ladder-diagram,
+  .home-page .studio-card:not(.studio-card--second-brain) .studio-visual {
+    display: none;
+  }
+
+  /* Studio stats stay in one row instead of stacking into a broken column. */
+  .home-page .studio-signals {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-page .studio-signals div,
+  .home-page .studio-signals div:last-child {
+    grid-column: auto;
+    padding: 0 8px;
+    border-top: 0;
+    border-right: 1px solid var(--hairline);
+  }
+
+  .home-page .studio-signals div:first-child { padding-left: 0; }
+  .home-page .studio-signals div:last-child { padding-right: 0; border-right: 0; }
 }
