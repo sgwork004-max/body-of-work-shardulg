@@ -119,14 +119,14 @@ const homePreviewContent = {
       ["Brand system", "Turned founder inputs, customer insight, and market research into one messaging system across the website, LinkedIn, sales collateral, and outreach."],
       ["Ops MIS", "Automated visibility across pipeline, WIP, delays, SLA health, bottlenecks, and weekly delivery forecasts."],
       ["Platform", "Supported product GTM through messaging, use-case narratives, sales collateral, and dashboard-led positioning."],
-      ["Hiring", "Screened 150+ candidates across three roles and built evaluation frameworks that led to three final hires."]
+      ["Hiring", "Screened 180+ candidates across three roles and built the evaluation frameworks behind three final hires."]
     ]
   },
   "Rayden Design Studio": {
     intro: "The assignment was not to send more messages. It was to build a repeatable route from the right account to a real conversation.",
     sections: [
       ["Built", "Defined the ICP, assembled the prospect base, wrote the outreach logic, and documented the operating SOP."],
-      ["Tested", "Iterated hooks, proof, sequencing, and follow-ups against live response patterns across three continents."],
+      ["Tested", "Researched every brand before the first message and iterated hooks, proof, sequencing, and follow-ups across India, Dubai, Abu Dhabi and Singapore."],
       ["Learned", "Premium buyers respond to relevance and commercial clarity, not volume dressed up as personalization."]
     ]
   },
@@ -191,7 +191,7 @@ const homePreviewContent = {
     sections: [
       ["Operating rhythm", "Connected daily notes, weekly planning, and quarterly direction inside one working system."],
       ["Infrastructure", "Built local Markdown storage, calendar logic, file watching, themes, importers, and extensible desktop utilities."],
-      ["Release", "Packaged and signed the production macOS app after passing core, TypeScript, Rust, Vite, and signature checks."]
+      ["Release", "Packaged and published the open-source 0.6.1 macOS release after passing core, TypeScript, Rust, and Vite checks."]
     ]
   },
   ProofLog: {
@@ -205,7 +205,7 @@ const homePreviewContent = {
   "Second Brain": {
     intro: "A file-native operating memory designed to connect work, learning, people, meetings, principles, and output instead of leaving them trapped in separate apps.",
     sections: [
-      ["Structure", "Separates raw inbox material from maintained wiki pages, periodic reflection, and published output."],
+      ["Structure", "Separates raw capture from entity pages kept current, reusable knowledge, a dated timeline, and published output."],
       ["Connections", "Links projects, frameworks, sources, people, and reflections into one navigable graph."],
       ["Application", "Used the archive to recover evidence, sharpen positioning, and shape the body of work presented on this site."]
     ]
@@ -253,7 +253,7 @@ const homePreviewEditorial = {
   },
   "Rayden Design Studio": {
     hook: "A premium outbound engine built from zero, then made repeatable.",
-    outcome: "228 touches led to 34+ replies and 20+ meetings.",
+    outcome: "1,000+ researched first messages booked meetings at 2.5–3% and returned more than 5x the campaign cost in orders.",
     takeaway: "Good outbound is not a writing trick. It is a system for matching relevance, timing, proof, and follow-through.",
     tags: ["ICP", "Outbound", "Sales copy", "SOP"]
   },
@@ -300,8 +300,8 @@ const homePreviewEditorial = {
     tags: ["Next.js", "Money", "Visualization"]
   },
   Manager: {
-    hook: "A commercial-ready NotePlan alternative built around an operator’s day, week, and quarter.",
-    outcome: "A signed macOS app moved planning, notes, calendars, review, and local Markdown into one operator-grade system.",
+    hook: "An open-source, local-first planning app built around an operator’s day, week, and quarter.",
+    outcome: "An open-source macOS app moved planning, notes, calendars, review, and local Markdown into one operator-grade system.",
     takeaway: "The best planning system is not the one with the longest feature list. It is the one shaped around the cadence of the person making decisions.",
     tags: ["macOS", "Tauri", "Local Markdown", "Operator planning"]
   },
