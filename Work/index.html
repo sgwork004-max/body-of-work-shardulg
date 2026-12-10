@@ -12,13 +12,36 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..600,20,0..1&amp;family=Inter:wght@400;500;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../styles.css?v=161" />
+    <link rel="stylesheet" href="/shell.css?v=2" />
   </head>
   <body class="story-page work-story-page">
-    <header class="site-header">
-      <a class="mark" href="/">SG/</a>
-      <nav class="nav" aria-label="Primary navigation"><a href="/Work/">Work</a><a href="/Projects/">Projects</a><a href="/Studio/">Studio</a><a href="/Writing/">Writing</a></nav>
-      <a class="contact-pill" href="/#contact" aria-label="Contact Shardul"><span>Contact</span><b aria-hidden="true">↗</b></a>
+    <header class="hd" data-hd>
+      <div class="hd-in">
+        <a class="hd-mark" href="/" aria-label="Shardul Gupta, back to top">SG/</a>
+        <p class="hd-meta"><span>Shardul Gupta</span><span>Body of work</span></p>
+        <nav class="hd-nav" aria-label="Sections" data-nav>
+          <a class="is-on" aria-current="page" href="/Work/"><i>01</i>Work</a>
+          <a href="/Projects/"><i>02</i>Projects</a>
+          <a href="/Studio/"><i>03</i>Studio</a>
+          <a href="/Writing/"><i>04</i>Writing</a>
+          
+        </nav>
+        <a class="hd-cta" href="/#contact"><span>Let's talk</span><b aria-hidden="true">↘</b></a>
+        <button class="hd-menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn><span>Menu</span><i aria-hidden="true"></i></button>
+      </div>
+      <div class="hd-bar" aria-hidden="true"><i data-progress></i></div>
     </header>
+
+    <div class="menu" id="menu" hidden data-menu>
+      <nav aria-label="Sections, mobile">
+        <a href="/Work/"><i>01</i>Work</a>
+        <a href="/Projects/"><i>02</i>Projects</a>
+        <a href="/Studio/"><i>03</i>Studio</a>
+        <a href="/Writing/"><i>04</i>Writing</a>
+        <a href="/#contact"><i>05</i>Contact</a>
+      </nav>
+      <a class="link-mono" href="mailto:hello@shardulgupta.in" target="_blank" rel="noopener noreferrer">hello@shardulgupta.in <span aria-hidden="true">↗</span></a>
+    </div>
 
     <main class="page">
       <section class="story-hero">
@@ -179,7 +202,7 @@
             <header class="chapter-head">
               <p class="file-meta">The third room · a pipeline built and operated end to end</p>
               <h2>Outbound moved from messages sent to a system another operator could run.</h2>
-              <p>Rayden had no outbound process. Every new conversation came through referrals. I defined the ICP, built the prospect base, developed the angles, managed replies, booked meetings, and documented the process for handover. The 2025 pilot turned 228 targeted touches into 34+ replies and 20+ meetings. The 2026 campaign (Mar to Oct) scaled it to 1,000+ researched first messages across India, Dubai, Abu Dhabi and Singapore, and orders from those cold conversations returned more than 5x its full cost.</p>
+              <p>Rayden had no outbound process. Every new conversation came through referrals. I defined the ICP, built the prospect base, developed the angles, managed replies, booked meetings, and documented the process for handover. The 2025 pilot turned 228 targeted touches into 34+ replies and 20+ meetings. The 2026 campaign (Mar to Oct) scaled it to 3,000+ researched first messages across India, Dubai, Abu Dhabi and Singapore, and orders from those cold conversations returned more than 5x its full cost.</p>
             </header>
             <div class="chapter-proof">
               <div><strong>1,000+</strong><span>researched first messages</span></div>
@@ -299,7 +322,8 @@
       </section>
     </main>
 
-    <footer class="site-footer"><p class="catalog-line">SG / WORK / NOV 2026</p><span class="footer-mark">SG/</span></footer>
+    <footer class="ft wrap"><p class="mono">SG / Body of work / Dec 2026</p><a class="hd-mark" href="/" aria-label="Home">SG/</a></footer>
     <script src="../script.js?v=51"></script>
+    <script src="/shell.js?v=1" defer></script>
   </body>
 </html>
